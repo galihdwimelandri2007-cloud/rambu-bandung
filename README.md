@@ -24,7 +24,7 @@ WebGIS Rambu Bandung memadukan peta interaktif dan pengelolaan data atribut dala
 
 Titik rambu tidak diklasterkan: semua titik tampil bersamaan dengan ukuran simbol tetap, termasuk titik yang berdekatan atau bertumpuk. Setiap data yang ditambah atau diedit langsung memperbarui kolom geometri sehingga titik baru muncul di layer GeoServer.
 
-**Sumber data:** _(isi: nama instansi / portal data, tahun data, dan tautan sumber)_
+**Sumber data:** Dataset *Sebaran Rambu Pemberhentian Transportasi Umum* dari Dinas Perhubungan Kota Bandung, dipublikasikan melalui Portal Geodata Kota Bandung pada 25 Juni 2026 (kategori Transportasi, jenis data vektor, lisensi Public Domain). Tautan: [geodata.bandung.go.id/catalogue/#/dataset/232](https://geodata.bandung.go.id/catalogue/#/dataset/232)
 
 ## 3. Teknologi Pembangun Produk
 
