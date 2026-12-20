@@ -80,6 +80,7 @@ Titik rambu tidak diklasterkan: semua titik tampil bersamaan dengan ukuran simbo
 
 ### GeoServer dan Database
 ![Layer pgweb:rambu di GeoServer](screenshots/12-geoserver-layer-preview.png)
+
 *Layer `pgweb:rambu` pada GeoServer (Layer Preview).*
 
 ![Tabel rambu di MySQL](screenshots/13-database-mysql.png)
